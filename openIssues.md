@@ -20,3 +20,5 @@
 > school project, faster especially for map field calculations
 * Python
 > bigger libraries available
+
+### Decision: OPEN
