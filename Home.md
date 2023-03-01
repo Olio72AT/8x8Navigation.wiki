@@ -4,4 +4,4 @@ The idea:
 
 Transferring a GPS track to an intelligent 8x8 Led Panel View. 
 
-##OpenIssues
+[Open Issues](openIssues)
