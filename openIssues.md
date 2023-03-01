@@ -1,0 +1,5 @@
+1. Defining the end architecture. 
+
+* Raspberry 3 or 4 with 1 or more GB ram.
+* Controller: Mega2560 
+
