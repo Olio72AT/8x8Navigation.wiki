@@ -2,4 +2,7 @@
 
 * Raspberry 3 or 4 with 1 or more GB ram.
 * Controller: Mega2560 
+** Too less ram, needs extra curcuit to implement either USB or alternative
+** No GPS functionality on board
+ 
 
