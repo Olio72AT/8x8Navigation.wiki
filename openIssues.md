@@ -8,7 +8,8 @@
 > No GPS functionality on board <br>
 
 * Odroid: Model open 
-
+> c++ Support <br>
+> Matrix support: [Matrix Shield](https://github.com/codewalkerster/led_matrix_shiled/blob/master/dot_test.c)
 
 ### Decision: Raspberry either 3 or 4.
 
