@@ -1,5 +1,3 @@
-<base target="_blank">
-
 ## 1. Defining the end architecture: 
 
 * Raspberry 3 or 4 with 1 or more GB ram.
@@ -11,7 +9,7 @@
 
 * Odroid: Model open 
 > c++ Support <br>
-> Matrix support: [Matrix Shield](https://github.com/codewalkerster/led_matrix_shiled/blob/master/dot_test.c)
+> Matrix support: [Matrix Shield](https://github.com/codewalkerster/led_matrix_shiled/blob/master/dot_test.c){:target="_blank"}
 
 ### Decision: Raspberry either 3 or 4.
 
