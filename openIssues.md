@@ -1,4 +1,4 @@
-1. Defining the end architecture: 
+## 1. Defining the end architecture: 
 
 * Raspberry 3 or 4 with 1 or more GB ram.
 > GPS, WLAN and USB on board
@@ -7,9 +7,9 @@
 > Too less ram, needs extra curcuit to implement either USB or alternative <br>
 > No GPS functionality on board <br>
 
-Decision: Raspberry either 3 or 4.
+### Decision: Raspberry either 3 or 4.
 
-2. Programming language:
+## 2. Programming language:
 
 * C++ preferred
 > school project, faster especially for map field calculations
