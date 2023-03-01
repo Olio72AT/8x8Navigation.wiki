@@ -7,6 +7,9 @@
 > Too less ram, needs extra curcuit to implement either USB or alternative <br>
 > No GPS functionality on board <br>
 
+* Odroid: Model open 
+
+
 ### Decision: Raspberry either 3 or 4.
 
 ## 2. Programming language:
